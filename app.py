@@ -212,13 +212,13 @@ with col_text:
     st.markdown("<h1 style='margin-top: 40px; color: #333;'>Pratik Sunar</h1>", unsafe_allow_html=True)
     st.markdown("""
     <p class='intro-text'>
-    Data Analyst with hands-on experience in Data science, Machine learning, and Business intelligence in Insurance and Pharmaceutical sectors.
+    Data Analyst with 3 years of experience in data analysis, machine learning, and business intelligence, supporting demand analysis, product marketing, and operational decision-making.
     </p>
     <p class='intro-text'>
-    Skilled in SQL, Python, Power BI, Excel, Streamlit and AWS. During recent Internship at VHI Group DAC gained experience in customer call analytics using AWS cloud services, enhancing logic for Outlier Claims model (OCM), implementing Oracle PL/SQL and VBA solutions that automated client reporting and enhanced operational efficiency.
+    Experienced in customer call analytics, customer churn analysis, consumption trends, billing discrepancy investigation, and KPI reporting. Currently working as a Reporting Analyst at Yuno Energy.
     </p>
     <p class='intro-text'>
-    Proven ability to query multi-million-row datasets and build interactive dashboards. An academic foundation in Statistics and Data Analytics, combined with practical exposure to real-world data challenges. Currently based in Ireland with Stamp 1G eligible to work in Ireland.
+    Skilled in SQL, Python, Power BI, Excel, VBA, AWS, Streamlit and Oracle PL/SQL, turning large datasets into actionable, customer-focused insights. Currently based in Ireland with Stamp 1G eligible to work in Ireland.
     </p>
     """, unsafe_allow_html=True)
 
@@ -238,17 +238,28 @@ st.markdown('<a href="#contact" class="contact-btn">Contact Me</a>', unsafe_allo
 st.markdown("""
 <div class='section-card'>
     <h2>Experience</h2>
-    <h3><strong>VHI Group DAC – Data Analyst Intern | Dublin, Ireland | May 2025 – Aug 2025</strong></h3>
+    <h3><strong>Yuno Energy – Reporting Analyst | Ireland | Nov 2025 – Present</strong></h3>
     <ul>
-        <li><strong>Analyzed 30k healthcare and drug claims records to identify drug dosage anomalies across Hospitals in Ireland, enhancing the Outlier Claims Model</strong></li>
-        <li><strong>Applied Anthropic’s Haiku LLM on 2,000+ customer call transcripts using AWS workflow (S3, Lambda, Transcribe, Bedrock), uncovering key insights for Cancellations and travel related calls</strong></li>
-        <li><strong>Automated reporting using VBA and Oracle PL/SQL, improving workflow efficiency and maintaining strong data governance</strong></li>
+        <li><strong>Analysed customer account and energy consumption data to identify trends, billing discrepancies, and potential data quality issues</strong></li>
+        <li><strong>Tracked customer churn patterns and recurring billing discrepancies to inform customer retention and operational improvements</strong></li>
+        <li><strong>Maintained accurate customer records, case documentation, and compliance information using Excel and Power BI</strong></li>
     </ul>
-    <h3><strong>Alembic Pharmaceutical – Market Data Analyst | Shillong, India | Dec 2022 – Apr 2024</strong></h3>
+    <h3><strong>Vhi Insurance – Data Analyst Intern | Ireland | May 2025 – Aug 2025</strong></h3>
     <ul>
-        <li><strong>Analyzed regional prescription and sales data for Azithral and Leveta-M to identify usage patterns, target segments, and high-potential prescribers</strong></li>
-        <li><strong>Applied statistical analysis and machine learning techniques (clustering, regression) to evaluate prescription behavior and guide promotional strategies</strong></li>
-        <li><strong>Collaborated with sales and marketing teams to align data-driven insights with business strategy, contributing to a 110% quarterly growth</strong></li>
+        <li><strong>Analyzed 2,000+ travel insurance and cancellation calls using Anthropic Haiku within an AWS pipeline (S3, Lambda, Transcribe, Bedrock)</strong></li>
+        <li><strong>Developed Power BI dashboards for the Special Investigation Unit to monitor outlier claims, improving claims review efficiency by 20%</strong></li>
+        <li><strong>Analyzed 30K insurance claims records, identifying drug dosage irregularities across hospitals in Ireland to support fraud detection and enhance Outlier Claims Models</strong></li>
+        <li><strong>Built an automated VBA reporting tool integrated with Oracle PL/SQL, reducing manual workload and improving Treatment Abroad reporting accuracy</strong></li>
+    </ul>
+    <h3><strong>Alembic Pharmaceutical – Market Data Analyst | Shillong, India | Sep 2022 – Jan 2025</strong></h3>
+    <ul>
+        <li><strong>Prepared analysis-ready datasets through validation, cleansing, and transformation, reducing downstream reporting defects by 25%</strong></li>
+        <li><strong>Analyzed regional prescription and sales data for Azithral and Leveta-M to identify target segments and high-potential prescribers</strong></li>
+        <li><strong>Applied statistical analysis and machine learning (clustering, regression) to evaluate prescription insights for promotional strategies</strong></li>
+        <li><strong>Supported reporting automation with Python and AWS data pipelines, reducing manual intervention and improving data refresh frequency</strong></li>
+        <li><strong>Monitored reporting environments with AWS CloudWatch, proactively identifying data issues and minimizing disruption</strong></li>
+        <li><strong>Collaborated with sales and marketing teams to integrate research findings into strategy, resulting in a 110% increase in one quarter</strong></li>
+        <li><strong>Improved data workflows through continuous process enhancement, raising efficiency and reducing reporting errors</strong></li>
     </ul>
 </div>
 """, unsafe_allow_html=True)
@@ -369,7 +380,7 @@ with col6:
 
 st.markdown("</div>", unsafe_allow_html=True)
 
-# Skills Section (unchanged)
+# Skills Section
 st.markdown("""
 <div class='section-card'>
     <h2>Skills</h2>
@@ -377,22 +388,32 @@ st.markdown("""
         <div class='skill-item tooltip'>
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="skill-logo" alt="Python">
             <div class='skill-name'>Python</div>
-            <span class='tooltiptext'>Advanced<br>Pandas, NumPy, Scikit-learn, Streamlit, ML Models</span>
+            <span class='tooltiptext'>Advanced<br>Pandas, NumPy, EDA, Predictive Modelling, Machine Learning</span>
         </div>
         <div class='skill-item tooltip'>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" class="skill-logo" alt="PostgreSQL">
-            <div class='skill-name'>PostgreSQL</div>
-            <span class='tooltiptext'>Advanced<br>Complex queries, CTEs, Window functions, Joins</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" class="skill-logo" alt="SQL">
+            <div class='skill-name'>SQL</div>
+            <span class='tooltiptext'>Advanced<br>Window functions, Joins, CTEs, Stored procedures, ETL</span>
+        </div>
+        <div class='skill-item tooltip'>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" class="skill-logo" alt="Oracle PL/SQL">
+            <div class='skill-name'>Oracle PL/SQL</div>
+            <span class='tooltiptext'>Proficient<br>Reporting automation & data integration</span>
         </div>
         <div class='skill-item tooltip'>
             <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" class="skill-logo" alt="Power BI">
             <div class='skill-name'>Power BI</div>
-            <span class='tooltiptext'>Advanced<br>DAX, Power Query, Interactive Dashboards</span>
+            <span class='tooltiptext'>Advanced<br>DAX, Power Query, Data Modelling (Star & Snowflake, SCD)</span>
+        </div>
+        <div class='skill-item tooltip'>
+            <img src="https://logos-world.net/wp-content/uploads/2022/02/Microsoft-Excel-Logo.png" class="skill-logo" alt="Excel">
+            <div class='skill-name'>Excel & VBA</div>
+            <span class='tooltiptext'>Advanced<br>Pivot tables, advanced formulas, VBA automation</span>
         </div>
         <div class='skill-item tooltip'>
             <img src="https://www.logo.wine/a/logo/Amazon_Web_Services/Amazon_Web_Services-Logo.wine.svg" class="skill-logo" alt="AWS">
             <div class='skill-name'>AWS</div>
-            <span class='tooltiptext'>Proficient<br>S3, Lambda, Bedrock, Transcribe, Step Functions</span>
+            <span class='tooltiptext'>Proficient<br>S3, Lambda, Bedrock, Transcribe, CloudWatch</span>
         </div>
         <div class='skill-item tooltip'>
             <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Amazon-S3-Logo.svg" class="skill-logo" alt="Amazon S3">
@@ -400,7 +421,7 @@ st.markdown("""
             <span class='tooltiptext'>Proficient<br>Data storage & retrieval for analytics</span>
         </div>
         <div class='skill-item tooltip'>
-            <img src="https://cdn.worldvectorlogo.com/logos/aws-lambda-1.svg" class="tool-icon" alt="AWS Lambda">
+            <img src="https://cdn.worldvectorlogo.com/logos/aws-lambda-1.svg" class="skill-logo" alt="AWS Lambda">
             <div class='skill-name'>AWS Lambda</div>
             <span class='tooltiptext'>Proficient<br>Serverless functions for automation</span>
         </div>
@@ -410,24 +431,14 @@ st.markdown("""
             <span class='tooltiptext'>Proficient<br>LLM integration (Haiku) for call analytics</span>
         </div>
         <div class='skill-item tooltip'>
-            <img src="https://logos-world.net/wp-content/uploads/2022/02/Microsoft-Excel-Logo.png" class="skill-logo" alt="Excel">
-            <div class='skill-name'>Excel & VBA</div>
-            <span class='tooltiptext'>Advanced<br>Pivot tables, advanced formulas, VBA automation</span>
-        </div>
-        <div class='skill-item tooltip'>
             <img src="https://streamlit.io/images/brand/streamlit-logo-primary-colormark-darktext.png" class="skill-logo" alt="Streamlit">
             <div class='skill-name'>Streamlit</div>
             <span class='tooltiptext'>Advanced<br>Interactive web apps & dashboards</span>
         </div>
         <div class='skill-item tooltip'>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg" class="skill-logo" alt="Git">
-            <div class='skill-name'>Git</div>
-            <span class='tooltiptext'>Proficient<br>Version control & collaboration</span>
-        </div>
-        <div class='skill-item tooltip'>
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" class="skill-logo" alt="Docker">
-            <div class='skill-name'>Docker</div>
-            <span class='tooltiptext'>Intermediate<br>Containerization for deployment</span>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spss/spss-original.svg" class="skill-logo" alt="SPSS">
+            <div class='skill-name'>SPSS</div>
+            <span class='tooltiptext'>Proficient<br>Statistical analysis</span>
         </div>
     </div>
 </div>
@@ -507,21 +518,22 @@ st.markdown("""
 <div class='section-card'>
     <h2>Education</h2>
     <ul>
-        <li><strong>MSc in Data Analytics</strong></li>
+        <li><strong>MSc in Data Analytics</strong> | First Class Honours</li>
         <ul class="education-nested">
             <li><strong>National College of Ireland</strong> | Sept 2024 – Oct 2025</li>
             <li><strong>Modules:</strong> Statistics, Data Governance, Business Intelligence, Machine Learning, Deep Learning, Generative AI</li>
             <li><strong>Research:</strong> Enhancing Short-Term Solar Irradiance Prediction Accuracy with SARIMA-LSTM and XGBoost: A Case Study Using the UNISOLAR Dataset</li>
         </ul>
-        <li><strong>BSc in Statistics (Hons)</strong></li>
+        <li><strong>BSc in Statistics (Hons)</strong> | First Class Honours</li>
         <ul class="education-nested">
-            <li><strong>St. Anthony’s College</strong> | Graduated 2021</li>
+            <li><strong>St. Anthony’s College, India</strong> | Apr 2019 – Jun 2022</li>
         </ul>
     </ul>
     <h3><strong>Certifications</strong></h3>
     <ul>
-        <li><strong>Data Analytics Bootcamp</strong> | Great Learning | Feb 2024</li>
-        <li><strong>Excel, SQL and Power BI</strong> | Codebasics | Sep 2023 - Apr 2024</li>
+        <li><strong>AWS Certified Solutions Architect – Associate (SAA-C03)</strong></li>
+        <li><strong>AWS Certified Developer – Associate (DVA-C02)</strong></li>
+        <li><strong>Microsoft Azure Fundamentals (AZ-900)</strong></li>
     </ul>
 </div>
 """, unsafe_allow_html=True)
