@@ -212,7 +212,7 @@ with col_text:
     st.markdown("<h1 style='margin-top: 40px; color: #333;'>Pratik Sunar</h1>", unsafe_allow_html=True)
     st.markdown("""
     <p class='intro-text'>
-    Data Analyst with 3 years of experience in data analysis, machine learning, and business intelligence, supporting demand analysis, product marketing, and operational decision-making.
+    Data professional with 3 years of experience in data analysis, machine learning, and business intelligence, supporting demand analysis, product marketing, and operational decision-making.
     </p>
     <p class='intro-text'>
     Experienced in customer call analytics, customer churn analysis, consumption trends, billing discrepancy investigation, and KPI reporting. Currently working as a Reporting Analyst at Yuno Energy.
